@@ -12,7 +12,7 @@ Concept | Use it to provide conceptual information, answering the question "What
 Task | Use it to provide instructional information, answering the question "How to do this?"
 Reference | Use it to provide additional information, such as a table with reference values, or additional information
 
-https://github.com/SuelenSilvaLimassl/UdemyExercise/blob/main/download.jpeg
+[[https://github.com/SuelenSilvaLimassl/UdemyExercise/blob/main/download.jpeg]]
 
 
 ## Heading 2
